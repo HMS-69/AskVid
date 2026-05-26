@@ -1,0 +1,8 @@
+youtube_transcript_api
+langchain
+langchain_huggingface
+langchain_text_splitters
+langchain_community
+sentence_transformers
+faiss-cpu
+streamlit
